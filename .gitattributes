@@ -1,0 +1,2 @@
+# QC 구현 소스는 배포본에 싣지 않는다(prebuilt/qc 의 .so 로 대신한다).
+src/qc_private export-ignore
